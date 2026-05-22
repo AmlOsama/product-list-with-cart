@@ -47,3 +47,5 @@ function ProductCard({ image, category, name, price, onAddToCart }) {
 }
 
 export default ProductCard
+
+
